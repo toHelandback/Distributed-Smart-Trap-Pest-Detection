@@ -76,7 +76,7 @@ with col1:
             with metric_cols[idx]:
                 st.metric(label=class_name, value=count)
     else:
-        st.info("No pest detection run yet. Select a trap on the right and click **Run YOLO Pest Detection**.")
+        st.info("No pest detection run yet. Select a trap on the right and click **Run AI Pest Detection**.")
 
 with col2:
     st.markdown("### Trap Diagnostic & Detection")
